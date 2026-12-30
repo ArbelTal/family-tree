@@ -1,0 +1,968 @@
+﻿0 HEAD
+1 SOUR TalFamilyTree
+2 VERS 1.0
+1 SUBM @U1@
+1 GEDC
+2 VERS 5.5.1
+2 FORM LINEAGE-LINKED
+1 CHAR UTF-8
+1 LANG Hebrew
+0 @U1@ SUBM
+1 NAME Arbel Tal
+0 @GAB0@ INDI
+1 NAME גבריאל /טבול/
+2 GIVN גבריאל
+2 SURN טבול
+1 NAME Gabriel /Teboul/
+2 GIVN Gabriel
+2 SURN Teboul
+2 TYPE aka
+1 SEX M
+1 DEAT Y
+1 SOUR @S_EXTRAIT@
+1 NOTE רמת ודאות: מאומת. אביו של אליהו. נכדו, אבא שלך, נושא את שמו.
+1 FAMS @F1@
+0 @ZAR@ INDI
+1 NAME Zarie (?) /דראי/
+2 GIVN Zarie (?)
+2 SURN דראי
+2 _MARNM טבול
+1 NAME Zarie (?) /Dray/
+2 GIVN Zarie (?)
+2 SURN Dray
+2 TYPE aka
+1 SEX F
+1 DEAT Y
+1 SOUR @S_EXTRAIT@
+1 NOTE רמת ודאות: מאומת.
+1 FAMS @F1@
+0 @ELI@ INDI
+1 NAME אליהו /טבול/
+2 GIVN אליהו
+2 SURN טבול
+1 NAME Elie /Teboul/
+2 GIVN Elie
+2 SURN Teboul
+2 TYPE aka
+1 SEX M
+1 BIRT
+2 DATE DEC 1922
+2 PLAC Oujda, Morocco
+2 NOTE 19 או 29 בדצמבר. המסמכים סותרים.
+1 BURI
+2 PLAC Israel
+2 NOTE לפי עדות משפחתית
+1 DEAT Y
+1 SOUR @S_CERTIFICAT@
+1 SOUR @S_EXTRAIT@
+1 SOUR @S_PERMIS@
+1 NOTE רמת ודאות: מאומת. חייט מאוג׳דה. בגיל 25 קיבל אישור לנסיעה אחת, לצמיתות, ועזב את מרוקו.
+1 FAMC @F1@
+1 FAMS @F3@
+0 @MIR@ INDI
+1 NAME מרים //
+2 GIVN מרים
+2 _MARNM טבול
+1 SEX F
+1 BURI
+2 PLAC Israel
+2 NOTE לפי עדות משפחתית
+1 DEAT Y
+1 SOUR @S_CERTIFICAT@
+1 NOTE רמת ודאות: ידע אישי. אשתו של אליהו. שם הנעורים שלה הוא אחד החסרים החשובים בעץ.
+1 NOTE אביה הוא אולי יעקב, לפי קריאה חלשה של הכתובה. הקשר לא מאומת ולכן לא נכלל בקובץ.
+1 FAMS @F3@
+0 @PER@ INDI
+1 NAME פרץ /רביץ/
+2 GIVN פרץ
+2 SURN רביץ
+1 SEX M
+1 BIRT
+2 DATE 23 MAR 1915
+2 PLAC Nowogródek (Navahrudak), Belarus
+1 DEAT
+2 DATE 21 FEB 2005
+2 PLAC Kibbutz Eilon, Israel
+1 SOUR @S_EDUT@
+1 SOUR @S_A200@
+1 SOUR @S_YYPER@
+1 NOTE רמת ודאות: מאומת. הבן הבכור במשפחת סנדלר מנובוגרודק. שירת בצבא האדום, איבד את הוריו ואת שלושת אחיו, והגיע לאילון ב־1946.
+1 FAMC @F11@
+1 FAMS @F4@
+0 @ZEH@ INDI
+1 NAME זהבה /יקימובסקי/
+2 GIVN זהבה
+2 SURN יקימובסקי
+2 _MARNM רביץ
+1 SEX F
+1 BIRT
+2 DATE BET 1920 AND 1923
+2 PLAC Słonim, Belarus
+2 NOTE 4.4.1920 לפי הקיבוץ, 1923 לפי העדות והגיליון
+1 DEAT
+2 DATE 25 OCT 1994
+2 PLAC Kibbutz Eilon, Israel
+1 SOUR @S_EDUT3@
+1 SOUR @S_PART@
+1 SOUR @S_HOL@
+1 SOUR @S_A200@
+1 SOUR @S_LICH@
+1 NOTE רמת ודאות: מאומת. פרטיזנית מסלונים, בשם ז׳ניה. לחמה ביערות מ־1942 עד 1944 והשתתפה בפיצוץ רכבות. את פרץ פגשה בלודז׳, ויחד הם הגיעו לארץ באונייה ״ביריה״ ב־1946.
+1 FAMC @F14@
+1 FAMS @F4@
+0 @AV@ INDI
+1 NAME גבריאל /טל/
+2 GIVN גבריאל
+2 SURN טל
+1 NAME גבריאל /טובול/
+2 GIVN גבריאל
+2 SURN טובול
+2 TYPE birth
+1 SEX M
+1 NOTE רמת ודאות: ידע אישי. אבא של ארבל, שגיא ורביד. בן לאליהו ומרים. נולד בשם המשפחה טובול, ושינה אותו בהמשך לטל.
+1 FAMC @F3@
+1 FAMS @F5@
+0 @HAN1@ INDI
+1 NAME חנה /טל/
+2 GIVN חנה
+2 SURN טל
+2 _MARNM לסרי
+1 SEX F
+1 NOTE רמת ודאות: ידע אישי. אחות של גבריאל. נשואה לשרלי לסרי, ואמא של שושי, יפעת וליטל.
+1 FAMC @F3@
+1 FAMS @F20@
+0 @MAL@ INDI
+1 NAME מלכה /טל/
+2 GIVN מלכה
+2 SURN טל
+2 _MARNM כספי
+1 SEX F
+1 NOTE רמת ודאות: ידע אישי. אחות של גבריאל. נשואה ליעקב (קובי) כספי, ואמא של אלירן, דורין ודנית.
+1 FAMC @F3@
+1 FAMS @F21@
+0 @YAA@ INDI
+1 NAME יעקב /טל/
+2 GIVN יעקב
+2 SURN טל
+1 SEX M
+1 NOTE רמת ודאות: ידע אישי. אח של גבריאל. נשוי לענת טל, ואבא של ליעד ושקד.
+1 FAMC @F3@
+1 FAMS @F23@
+0 @AHOT@ INDI
+1 NAME אילנה /טל/
+2 GIVN אילנה
+2 SURN טל
+2 _MARNM לוי
+1 SEX F
+1 NOTE רמת ודאות: ידע אישי. אחות של גבריאל. נשואה להרצל לוי, ואמא של רעות.
+1 FAMC @F3@
+1 FAMS @F22@
+0 @EM@ INDI
+1 NAME שרונה /רביץ/
+2 GIVN שרונה
+2 SURN רביץ
+2 _MARNM טל
+1 SEX F
+1 NOTE רמת ודאות: ידע אישי.
+1 FAMC @F4@
+1 FAMS @F5@
+0 @RUT@ INDI
+1 NAME רות /רביץ/
+2 GIVN רות
+2 SURN רביץ
+1 SEX F
+1 NOTE רמת ודאות: ידע אישי.
+1 FAMC @F4@
+0 @HAN2@ INDI
+1 NAME חנה /רביץ/
+2 GIVN חנה
+2 SURN רביץ
+2 _MARNM גבאי
+1 SEX F
+1 NOTE רמת ודאות: ידע אישי.
+1 FAMC @F4@
+1 FAMS @F7@
+0 @ME@ INDI
+1 NAME ארבל /טל/
+2 GIVN ארבל
+2 SURN טל
+1 SEX M
+1 NOTE רמת ודאות: ידע אישי. נשוי לשירה צוויג טל. כאן מתחיל העץ.
+1 FAMC @F5@
+1 FAMS @F6@
+0 @SHI@ INDI
+1 NAME שירה /צוויג/
+2 GIVN שירה
+2 SURN צוויג
+2 _MARNM צוויג טל
+1 SEX F
+1 NOTE רמת ודאות: ידע אישי.
+1 FAMC @F12@
+1 FAMS @F6@
+0 @LIL@ INDI
+1 NAME לילך /גבאי/
+2 GIVN לילך
+2 SURN גבאי
+1 SEX F
+1 NOTE רמת ודאות: ידע אישי.
+1 FAMC @F7@
+1 FAMS @F8@
+0 @SIG@ INDI
+1 NAME סיגל /גבאי/
+2 GIVN סיגל
+2 SURN גבאי
+1 SEX F
+1 BURI
+2 PLAC Kibbutz Gezer, Israel
+2 NOTE לפי עדות משפחתית
+1 DEAT Y
+1 NOTE רמת ודאות: ידע אישי.
+1 FAMC @F7@
+1 FAMS @F9@
+0 @OR@ INDI
+1 NAME אור //
+2 GIVN אור
+1 SEX U
+1 NOTE רמת ודאות: ידע אישי.
+1 FAMC @F7@
+1 FAMS @F10@
+0 @ITA@ INDI
+1 NAME איתמר /טל/
+2 GIVN איתמר
+2 SURN טל
+1 SEX M
+1 BIRT
+2 DATE 22 MAY 2016
+1 NOTE רמת ודאות: ידע אישי.
+1 FAMC @F6@
+0 @YUV@ INDI
+1 NAME יובל /טל/
+2 GIVN יובל
+2 SURN טל
+1 SEX F
+1 BIRT
+2 DATE 9 NOV 2018
+1 NOTE רמת ודאות: ידע אישי.
+1 FAMC @F6@
+0 @OME@ INDI
+1 NAME עומר /טל/
+2 GIVN עומר
+2 SURN טל
+1 SEX M
+1 BIRT
+2 DATE 11 APR 2022
+1 NOTE רמת ודאות: ידע אישי.
+1 FAMC @F6@
+0 @LIA@ INDI
+1 NAME ליאן //
+2 GIVN ליאן
+1 SEX F
+1 NOTE רמת ודאות: ידע אישי.
+1 FAMC @F8@
+0 @LIB@ INDI
+1 NAME ליבי //
+2 GIVN ליבי
+1 SEX F
+1 NOTE רמת ודאות: ידע אישי.
+1 FAMC @F8@
+0 @DAN@ INDI
+1 NAME דניאל //
+2 GIVN דניאל
+1 SEX M
+1 NOTE רמת ודאות: ידע אישי.
+1 FAMC @F9@
+0 @ITI@ INDI
+1 NAME איתי //
+2 GIVN איתי
+1 SEX M
+1 NOTE רמת ודאות: ידע אישי.
+1 FAMC @F10@
+0 @BAR@ INDI
+1 NAME ברוך ברל /רביץ/
+2 GIVN ברוך ברל
+2 SURN רביץ
+1 SEX M
+1 BIRT
+2 DATE BET 1887 AND 1898
+2 PLAC Nowogródek (Navahrudak), Belarus
+2 NOTE 1887 לפי דף העד, 1898 לפי רשימת הקיבוץ
+1 DEAT
+2 DATE BET 1941 AND 1942
+2 PLAC Nowogródek (Navahrudak), Belarus
+2 NOTE נרצח בשואה
+1 SOUR @S_EDUT@
+1 SOUR @S_EDUT2@
+1 SOUR @S_YYPER@
+1 SOUR @S_NOV@
+1 SOUR https://collections.yadvashem.org/en/names/5256365
+1 NOTE רמת ודאות: מאומת. סנדלר עצמאי מנובוגרודק.
+1 FAMS @F11@
+0 @HAY@ INDI
+1 NAME חיה (חייקה) //
+2 GIVN חיה (חייקה)
+2 _MARNM רביץ
+1 SEX F
+1 BIRT
+2 DATE BET 1890 AND 1900
+2 PLAC Nowogródek (Navahrudak), Belarus
+2 NOTE 1890 לפי דף העד, 1900 לפי הרשימה
+1 DEAT
+2 DATE BET 1941 AND 1942
+2 PLAC Nowogródek (Navahrudak), Belarus
+2 NOTE נרצחה בשואה
+1 SOUR @S_EDUT2@
+1 SOUR @S_YYPER@
+1 SOUR @S_NOV@
+1 SOUR https://collections.yadvashem.org/en/names/882986
+1 NOTE רמת ודאות: מאומת.
+1 FAMS @F11@
+0 @HEN@ INDI
+1 NAME הניה /רביץ/
+2 GIVN הניה
+2 SURN רביץ
+1 SEX F
+1 BIRT
+2 DATE ABT 1918
+1 DEAT
+2 DATE 1943
+2 PLAC Nowogródek (Navahrudak), Belarus
+2 NOTE נרצחה בשואה
+1 SOUR @S_EDUT2@
+1 SOUR @S_NOV@
+1 SOUR https://collections.yadvashem.org/en/names/9230354
+1 NOTE רמת ודאות: מאומת.
+1 FAMC @F11@
+0 @YIT@ INDI
+1 NAME יצחק /רביץ/
+2 GIVN יצחק
+2 SURN רביץ
+1 SEX M
+1 BIRT
+2 DATE ABT 1921
+1 DEAT
+2 DATE 1942
+2 PLAC Nowogródek (Navahrudak), Belarus
+2 NOTE נרצח בשואה
+1 SOUR @S_EDUT2@
+1 SOUR @S_NOV@
+1 SOUR https://collections.yadvashem.org/en/names/9230357
+1 NOTE רמת ודאות: מאומת.
+1 FAMC @F11@
+0 @REU@ INDI
+1 NAME ראובן /רביץ/
+2 GIVN ראובן
+2 SURN רביץ
+1 SEX M
+1 BIRT
+2 DATE ABT 1925
+1 DEAT
+2 DATE 1941
+2 PLAC Nowogródek (Navahrudak), Belarus
+2 NOTE נרצח בשואה
+1 SOUR @S_EDUT2@
+1 SOUR @S_NOV@
+1 SOUR https://collections.yadvashem.org/en/names/9230359
+1 NOTE רמת ודאות: מאומת.
+1 FAMC @F11@
+0 @DOV@ INDI
+1 NAME דב /יקימובסקי/
+2 GIVN דב
+2 SURN יקימובסקי
+1 SEX M
+1 BIRT
+2 DATE 1880
+2 PLAC Słonim, Belarus
+1 DEAT
+2 DATE 1942
+2 PLAC Słonim, Belarus
+2 NOTE נרצח בשואה
+1 SOUR @S_EDUT3@
+1 SOUR @S_A200@
+1 SOUR https://collections.yadvashem.org/en/names/9230243
+1 NOTE רמת ודאות: מאומת. יליד סלונים, בנה תנורים וכיריים בעיר ובכפרים. למשפחה היו בית ומטע. היה נשוי פעמיים.
+1 FAMS @F14@
+1 FAMS @F15@
+0 @RIS@ INDI
+1 NAME ריישה /איינשטיין/
+2 GIVN ריישה
+2 SURN איינשטיין
+2 _MARNM יקימובסקי
+1 SEX F
+1 BIRT
+2 DATE 1898
+2 PLAC Dereczyn, Belarus
+1 DEAT
+2 DATE 1942
+2 PLAC Słonim, Belarus
+2 NOTE נרצחה בשואה
+1 SOUR @S_EDUT3@
+1 SOUR @S_A200@
+1 SOUR https://collections.yadvashem.org/en/names/9230256
+1 NOTE רמת ודאות: מאומת. לבית איינשטיין, מהעיירה דרצ׳ין. עברה לסלונים כשהתחתנה. בדרצ׳ין נשארו הוריה, שתי אחיות ואח, ואח נוסף היגר לארצות הברית.
+1 FAMS @F14@
+0 @MOT@ INDI
+1 NAME מוטל /יקימובסקי/
+2 GIVN מוטל
+2 SURN יקימובסקי
+1 SEX M
+1 BIRT
+2 DATE 1905
+1 DEAT
+2 DATE 1943
+2 NOTE נרצח בשואה
+1 SOUR @S_EDUT3@
+1 SOUR @S_A200@
+1 SOUR https://collections.yadvashem.org/en/names/9230262
+1 NOTE רמת ודאות: מאומת. האח הבכור, מהאישה הראשונה של אביו. חי בארץ ישראל כשלוש שנים וחזר לסלונים לפני המלחמה. היו לו חמישה ילדים.
+1 FAMC @F15@
+0 @LEA@ INDI
+1 NAME לאה /יקימובסקי/
+2 GIVN לאה
+2 SURN יקימובסקי
+1 SEX F
+1 BIRT
+2 DATE 1907
+1 DEAT
+2 DATE NOV 1941
+2 PLAC Słonim, Belarus
+2 NOTE נרצחה בשואה
+1 SOUR @S_EDUT3@
+1 SOUR @S_A200@
+1 SOUR https://collections.yadvashem.org/en/names/9230279
+1 NOTE רמת ודאות: מאומת. האחות הבוגרת, מהאישה הראשונה של אביה. נלקחה באקציה של נובמבר 1941 עם בתה הקטנה. בת אחרת שלה, שרה, ניצלה.
+1 FAMC @F15@
+0 @YOS@ INDI
+1 NAME יוסל /יקימובסקי/
+2 GIVN יוסל
+2 SURN יקימובסקי
+1 SEX M
+1 BIRT
+2 DATE 1911
+1 DEAT
+2 DATE 1942
+2 PLAC Słonim, Belarus
+2 NOTE נרצח בשואה
+1 SOUR @S_EDUT3@
+1 SOUR @S_A200@
+1 SOUR https://collections.yadvashem.org/en/names/9230283
+1 NOTE רמת ודאות: מאומת.
+1 FAMC @F14@
+0 @AHA@ INDI
+1 NAME אהרון /יקימובסקי/
+2 GIVN אהרון
+2 SURN יקימובסקי
+1 SEX M
+1 BIRT
+2 DATE 1912
+1 DEAT
+2 DATE 1939
+2 PLAC Warsaw, Poland
+2 NOTE נפל כחייל בצבא פולין
+1 SOUR @S_EDUT3@
+1 SOUR @S_A200@
+1 SOUR https://collections.yadvashem.org/en/names/9230288
+1 NOTE רמת ודאות: מאומת. גויס לצבא פולין ונפל ב־1939. אחיו הבכור היה בקבורתו.
+1 FAMC @F14@
+0 @AVY@ INDI
+1 NAME אברהם /יקימובסקי/
+2 GIVN אברהם
+2 SURN יקימובסקי
+1 SEX M
+1 BIRT
+2 DATE 1923
+1 DEAT
+2 DATE 1944
+2 NOTE נפל ליד ורשה כחייל בצבא הסובייטי
+1 SOUR @S_EDUT3@
+1 SOUR @S_PART@
+1 SOUR @S_HOL@
+1 SOUR @S_A200@
+1 SOUR https://collections.yadvashem.org/en/names/9230298
+1 NOTE רמת ודאות: מאומת. אחיה התאום של זהבה. יצא ליער מוקדם, והוציא אליו את זהבה מהגטו. נפל ליד ורשה ב־1944 כחייל בצבא הסובייטי.
+1 FAMC @F14@
+0 @ROZ@ INDI
+1 NAME רוזה /יקימובסקי/
+2 GIVN רוזה
+2 SURN יקימובסקי
+1 SEX F
+1 BIRT
+2 DATE 1925
+1 DEAT
+2 DATE 1942
+2 PLAC Słonim, Belarus
+2 NOTE נרצחה בשואה
+1 SOUR @S_EDUT3@
+1 SOUR @S_A200@
+1 SOUR https://collections.yadvashem.org/en/names/9230339
+1 NOTE רמת ודאות: מאומת. האחות הקטנה. הסתתרה עם זהבה בבור ובדרך לדרצ׳ין וחזרה.
+1 FAMC @F14@
+0 @ELIZ@ INDI
+1 NAME אליעזר /צוויג/
+2 GIVN אליעזר
+2 SURN צוויג
+1 SEX M
+1 BIRT
+2 DATE 1 JAN 1956
+1 NOTE רמת ודאות: ידע אישי. אבא של שירה, טלי ומיכל. בן למיכאל וחיה צוויג. משפחתו הגיעה מפולין. התגרש מיהודית והתחתן בשנית עם אירית רביע.
+1 FAMC @F24@
+1 FAMS @F12@
+1 FAMS @F19@
+0 @YEH@ INDI
+1 NAME יהודית /אברהם/
+2 GIVN יהודית
+2 SURN אברהם
+2 _MARNM צוויג
+1 SEX F
+1 BIRT
+2 DATE 16 DEC 1955
+1 BURI
+2 DATE 9 FEB 2025
+2 PLAC Rehovot, Israel
+1 DEAT Y
+1 SOUR https://kdr.org.il/deceased/צוויג-יהודית/
+1 NOTE רמת ודאות: מאומת. אמא של שירה וטלי. בת לשמואל וציפורה אברהם. משפחתה הגיעה מרומניה. הייתה נשואה לאליעזר צוויג, והם התגרשו.
+1 FAMC @F13@
+1 FAMS @F12@
+0 @TZI@ INDI
+1 NAME ציפורה //
+2 GIVN ציפורה
+2 _MARNM אברהם
+1 SEX F
+1 BIRT
+2 DATE ABT 1923
+1 BURI
+2 DATE 9 APR 2021
+2 PLAC Rehovot, Israel
+1 DEAT Y
+1 SOUR https://kdr.org.il/deceased/אברהם-פני-צפורה/
+1 NOTE רמת ודאות: מאומת. אמא של יהודית ומיכאל, ואשתו של שמואל. בת של שלמה וסופיה.
+1 FAMC @F26@
+1 FAMS @F13@
+0 @SAG@ INDI
+1 NAME שגיא /טל/
+2 GIVN שגיא
+2 SURN טל
+1 SEX M
+1 BIRT
+2 DATE 21 AUG 1987
+1 NOTE רמת ודאות: ידע אישי. אח של ארבל. נשוי לגל סבו, ואבא של ליל ונור.
+1 FAMC @F5@
+1 FAMS @F16@
+0 @GAL@ INDI
+1 NAME גל /סבו/
+2 GIVN גל
+2 SURN סבו
+1 SEX F
+1 NOTE רמת ודאות: ידע אישי. נשואה לשגיא טל, ואמא של ליל ונור.
+1 FAMS @F16@
+0 @RAV@ INDI
+1 NAME רביד /טל/
+2 GIVN רביד
+2 SURN טל
+1 SEX F
+1 BIRT
+2 DATE 16 AUG 1992
+1 NOTE רמת ודאות: ידע אישי. אחות של ארבל. נשואה לניצן לוי, ואמא של גולן והללי.
+1 FAMC @F5@
+1 FAMS @F17@
+0 @NIT@ INDI
+1 NAME ניצן /לוי/
+2 GIVN ניצן
+2 SURN לוי
+1 SEX M
+1 NOTE רמת ודאות: ידע אישי. נשוי לרביד טל, ואבא של גולן והללי.
+1 FAMS @F17@
+0 @LEL@ INDI
+1 NAME ליל //
+2 GIVN ליל
+1 SEX F
+1 NOTE רמת ודאות: ידע אישי. בת של שגיא טל וגל סבו.
+1 FAMC @F16@
+0 @NUR@ INDI
+1 NAME נור //
+2 GIVN נור
+1 SEX F
+1 NOTE רמת ודאות: ידע אישי. בת של שגיא טל וגל סבו.
+1 FAMC @F16@
+0 @GOL@ INDI
+1 NAME גולן /לוי/
+2 GIVN גולן
+2 SURN לוי
+1 SEX M
+1 NOTE רמת ודאות: ידע אישי. בן של רביד טל וניצן לוי.
+1 FAMC @F17@
+0 @HLL@ INDI
+1 NAME הללי /לוי/
+2 GIVN הללי
+2 SURN לוי
+1 SEX F
+1 NOTE רמת ודאות: ידע אישי. בת של רביד טל וניצן לוי.
+1 FAMC @F17@
+0 @TAL@ INDI
+1 NAME טלי /צוויג/
+2 GIVN טלי
+2 SURN צוויג
+2 _MARNM בלכמן
+1 SEX F
+1 NOTE רמת ודאות: ידע אישי. אחות של שירה. נשואה לרן בלכמן, ואמא של יונתן ואדם.
+1 FAMC @F12@
+1 FAMS @F18@
+0 @RAN@ INDI
+1 NAME רן /בלכמן/
+2 GIVN רן
+2 SURN בלכמן
+1 SEX M
+1 NOTE רמת ודאות: ידע אישי. נשוי לטלי בלכמן, ואבא של יונתן ואדם.
+1 FAMS @F18@
+0 @YON@ INDI
+1 NAME יונתן /בלכמן/
+2 GIVN יונתן
+2 SURN בלכמן
+1 SEX M
+1 NOTE רמת ודאות: ידע אישי. בן של טלי ורן בלכמן.
+1 FAMC @F18@
+0 @ADA@ INDI
+1 NAME אדם /בלכמן/
+2 GIVN אדם
+2 SURN בלכמן
+1 SEX M
+1 NOTE רמת ודאות: ידע אישי. בן של טלי ורן בלכמן.
+1 FAMC @F18@
+0 @IRI@ INDI
+1 NAME אירית /רביע/
+2 GIVN אירית
+2 SURN רביע
+1 SEX F
+1 NOTE רמת ודאות: ידע אישי. נשואה לאליעזר צוויג, ואמא של מיכל.
+1 FAMS @F19@
+0 @MIC@ INDI
+1 NAME מיכל /צוויג/
+2 GIVN מיכל
+2 SURN צוויג
+1 SEX F
+1 NOTE רמת ודאות: ידע אישי. בת של אליעזר צוויג ואירית רביע. אחות של שירה וטלי מצד אבא.
+1 FAMC @F19@
+0 @CHA@ INDI
+1 NAME שרלי /לסרי/
+2 GIVN שרלי
+2 SURN לסרי
+1 SEX M
+1 NOTE רמת ודאות: ידע אישי. נשוי לחנה לסרי, ואבא של שושי, יפעת וליטל.
+1 FAMS @F20@
+0 @KOB@ INDI
+1 NAME יעקב (קובי) /כספי/
+2 GIVN יעקב (קובי)
+2 SURN כספי
+1 SEX M
+1 NOTE רמת ודאות: ידע אישי. נשוי למלכה כספי, ואבא של אלירן, דורין ודנית.
+1 FAMS @F21@
+0 @HER@ INDI
+1 NAME הרצל /לוי/
+2 GIVN הרצל
+2 SURN לוי
+1 SEX M
+1 NOTE רמת ודאות: ידע אישי. נשוי לאילנה לוי, ואבא של רעות.
+1 FAMS @F22@
+0 @SHO@ INDI
+1 NAME שושי //
+2 GIVN שושי
+1 SEX F
+1 NOTE רמת ודאות: ידע אישי. בת של חנה ושרלי לסרי.
+1 FAMC @F20@
+0 @YIF@ INDI
+1 NAME יפעת //
+2 GIVN יפעת
+2 _MARNM גבאי
+1 SEX F
+1 NOTE רמת ודאות: ידע אישי. בת של חנה ושרלי לסרי.
+1 FAMC @F20@
+0 @LIT@ INDI
+1 NAME ליטל //
+2 GIVN ליטל
+1 SEX F
+1 NOTE רמת ודאות: ידע אישי. בת של חנה ושרלי לסרי.
+1 FAMC @F20@
+0 @ELR@ INDI
+1 NAME אלירן //
+2 GIVN אלירן
+1 SEX M
+1 NOTE רמת ודאות: ידע אישי. בן של מלכה ויעקב (קובי) כספי.
+1 FAMC @F21@
+0 @DOR@ INDI
+1 NAME דורין //
+2 GIVN דורין
+1 SEX F
+1 NOTE רמת ודאות: ידע אישי. בת של מלכה ויעקב (קובי) כספי.
+1 FAMC @F21@
+0 @DNT@ INDI
+1 NAME דנית //
+2 GIVN דנית
+1 SEX F
+1 NOTE רמת ודאות: ידע אישי. בת של מלכה ויעקב (קובי) כספי.
+1 FAMC @F21@
+0 @REO@ INDI
+1 NAME רעות //
+2 GIVN רעות
+2 _MARNM חזן
+1 SEX F
+1 NOTE רמת ודאות: ידע אישי. בת של אילנה והרצל לוי.
+1 FAMC @F22@
+0 @ANA@ INDI
+1 NAME ענת //
+2 GIVN ענת
+2 _MARNM טל
+1 SEX F
+1 NOTE רמת ודאות: ידע אישי. נשואה ליעקב טל, ואמא של ליעד ושקד.
+1 FAMS @F23@
+0 @LIA2@ INDI
+1 NAME ליעד //
+2 GIVN ליעד
+1 SEX M
+1 NOTE רמת ודאות: ידע אישי. בן של יעקב וענת טל.
+1 FAMC @F23@
+0 @SHA@ INDI
+1 NAME שקד //
+2 GIVN שקד
+1 SEX F
+1 NOTE רמת ודאות: ידע אישי. בת של יעקב וענת טל.
+1 FAMC @F23@
+0 @SHM@ INDI
+1 NAME שמואל /אברהם/
+2 GIVN שמואל
+2 SURN אברהם
+1 SEX M
+1 BIRT
+2 DATE ABT 1918
+1 BURI
+2 DATE 19 OCT 1997
+2 PLAC Rehovot, Israel
+1 DEAT Y
+1 SOUR https://kdr.org.il/deceased/אברהם-שמואל-סמי/
+1 NOTE רמת ודאות: מאומת. ״סמי״. אבא של יהודית ומיכאל, ובעלה של ציפורה. בן של ליב.
+1 FAMC @F25@
+1 FAMS @F13@
+0 @MKA@ INDI
+1 NAME מיכאל /אברהם/
+2 GIVN מיכאל
+2 SURN אברהם
+1 SEX M
+1 NOTE רמת ודאות: ידע אישי. בן של שמואל וציפורה אברהם. אח של יהודית.
+1 FAMC @F13@
+0 @MZW@ INDI
+1 NAME מיכאל /צוויג/
+2 GIVN מיכאל
+2 SURN צוויג
+1 SEX M
+1 NOTE רמת ודאות: ידע אישי. אבא של אליעזר צוויג. משפחתו מפולין.
+1 FAMS @F24@
+0 @HZW@ INDI
+1 NAME חיה //
+2 GIVN חיה
+2 _MARNM צוויג
+1 SEX F
+1 NOTE רמת ודאות: ידע אישי. אמא של אליעזר צוויג.
+1 FAMS @F24@
+0 @LEI@ INDI
+1 NAME ליב //
+2 GIVN ליב
+1 SEX M
+1 DEAT Y
+1 SOUR https://kdr.org.il/deceased/אברהם-שמואל-סמי/
+1 NOTE רמת ודאות: מאומת. אבא של שמואל אברהם.
+1 FAMS @F25@
+0 @SHL@ INDI
+1 NAME שלמה //
+2 GIVN שלמה
+1 SEX M
+1 DEAT Y
+1 SOUR https://kdr.org.il/deceased/אברהם-פני-צפורה/
+1 NOTE רמת ודאות: מאומת. אבא של ציפורה אברהם.
+1 FAMS @F26@
+0 @SOF@ INDI
+1 NAME סופיה //
+2 GIVN סופיה
+1 SEX F
+1 DEAT Y
+1 SOUR https://kdr.org.il/deceased/אברהם-פני-צפורה/
+1 NOTE רמת ודאות: מאומת. אמא של ציפורה אברהם.
+1 FAMS @F26@
+0 @F1@ FAM
+1 HUSB @GAB0@
+1 WIFE @ZAR@
+1 CHIL @ELI@
+0 @F3@ FAM
+1 HUSB @ELI@
+1 WIFE @MIR@
+1 CHIL @AV@
+1 CHIL @HAN1@
+1 CHIL @MAL@
+1 CHIL @YAA@
+1 CHIL @AHOT@
+1 MARR
+2 DATE ABT DEC 1947
+2 PLAC Oujda, Morocco
+2 NOTE סביר בלבד, לפי כתובה שהקריאה שלה לא ודאית.
+2 SOUR @S_KETUBA@
+0 @F4@ FAM
+1 HUSB @PER@
+1 WIFE @ZEH@
+1 CHIL @EM@
+1 CHIL @RUT@
+1 CHIL @HAN2@
+0 @F5@ FAM
+1 HUSB @AV@
+1 WIFE @EM@
+1 CHIL @ME@
+1 CHIL @SAG@
+1 CHIL @RAV@
+0 @F6@ FAM
+1 HUSB @ME@
+1 WIFE @SHI@
+1 CHIL @ITA@
+1 CHIL @YUV@
+1 CHIL @OME@
+0 @F7@ FAM
+1 WIFE @HAN2@
+1 CHIL @LIL@
+1 CHIL @SIG@
+1 CHIL @OR@
+0 @F8@ FAM
+1 WIFE @LIL@
+1 CHIL @LIA@
+1 CHIL @LIB@
+0 @F9@ FAM
+1 WIFE @SIG@
+1 CHIL @DAN@
+0 @F10@ FAM
+1 WIFE @OR@
+1 CHIL @ITI@
+0 @F11@ FAM
+1 HUSB @BAR@
+1 WIFE @HAY@
+1 CHIL @PER@
+1 CHIL @HEN@
+1 CHIL @YIT@
+1 CHIL @REU@
+0 @F12@ FAM
+1 HUSB @ELIZ@
+1 WIFE @YEH@
+1 CHIL @SHI@
+1 CHIL @TAL@
+1 DIV Y
+0 @F13@ FAM
+1 HUSB @SHM@
+1 WIFE @TZI@
+1 CHIL @MKA@
+1 CHIL @YEH@
+0 @F14@ FAM
+1 HUSB @DOV@
+1 WIFE @RIS@
+1 CHIL @ZEH@
+1 CHIL @YOS@
+1 CHIL @AHA@
+1 CHIL @AVY@
+1 CHIL @ROZ@
+0 @F15@ FAM
+1 HUSB @DOV@
+1 CHIL @MOT@
+1 CHIL @LEA@
+0 @F16@ FAM
+1 HUSB @SAG@
+1 WIFE @GAL@
+1 CHIL @LEL@
+1 CHIL @NUR@
+0 @F17@ FAM
+1 WIFE @RAV@
+1 HUSB @NIT@
+1 CHIL @GOL@
+1 CHIL @HLL@
+0 @F18@ FAM
+1 WIFE @TAL@
+1 HUSB @RAN@
+1 CHIL @YON@
+1 CHIL @ADA@
+0 @F19@ FAM
+1 HUSB @ELIZ@
+1 WIFE @IRI@
+1 CHIL @MIC@
+0 @F20@ FAM
+1 WIFE @HAN1@
+1 HUSB @CHA@
+1 CHIL @SHO@
+1 CHIL @YIF@
+1 CHIL @LIT@
+0 @F21@ FAM
+1 WIFE @MAL@
+1 HUSB @KOB@
+1 CHIL @ELR@
+1 CHIL @DOR@
+1 CHIL @DNT@
+0 @F22@ FAM
+1 WIFE @AHOT@
+1 HUSB @HER@
+1 CHIL @REO@
+0 @F23@ FAM
+1 HUSB @YAA@
+1 WIFE @ANA@
+1 CHIL @LIA2@
+1 CHIL @SHA@
+0 @F24@ FAM
+1 HUSB @MZW@
+1 WIFE @HZW@
+1 CHIL @ELIZ@
+0 @F25@ FAM
+1 HUSB @LEI@
+1 CHIL @SHM@
+0 @F26@ FAM
+1 HUSB @SHL@
+1 WIFE @SOF@
+1 CHIL @TZI@
+0 @S_KETUBA@ SOUR
+1 TITL הכתובה מאוג׳דה
+1 NOTE כתובה · בית הדין הרבני באוג׳דה · תרגום מס׳ 322 · ד׳ בטבת תש״ח (סביר), 17.12.1947
+0 @S_CERTIFICAT@ SOUR
+1 TITL אישור האירוח מפליקאו
+1 NOTE תעודה · עיריית פליקאו, מחוז אוראן · 1948 (החודש מוסתר בחותמת)
+0 @S_EXTRAIT@ SOUR
+1 TITL תמצית הרישום המשטרתי
+1 NOTE הנציבות הצרפתית במרוקו · שירותי הביטחון · ללא תאריך קריא
+0 @S_PERMIS@ SOUR
+1 TITL אישור הנסיעה לאלג׳יריה
+1 NOTE Permis de circuler מס׳ 000002 · מחוז אוג׳דה · 11.10.1948
+0 @S_EDUT@ SOUR
+1 TITL דף העד לברוך ברל רביץ
+1 NOTE יד ושם · דף עד 5256365 · 9.4.1999
+1 PUBL https://collections.yadvashem.org/en/names/5256365
+0 @S_EDUT2@ SOUR
+1 TITL הרשומות שהגיש פרץ
+1 NOTE יד ושם · דפים שמילאו חברי קיבוץ אילון · ללא תאריך
+1 PUBL https://collections.yadvashem.org/en/names/9230342
+0 @S_EDUT3@ SOUR
+1 TITL הרשומות שהגישה זהבה
+1 NOTE יד ושם · דפים שמילאו חברי קיבוץ אילון · ללא תאריך
+1 PUBL https://collections.yadvashem.org/en/names/9230243
+0 @S_PART@ SOUR
+1 TITL רשימת הלוחמים של פלוגה 51
+1 NOTE JewishGen · The 51st Brigade, נספח 4 · ספר, עמוד 354
+1 PUBL https://www.jewishgen.org/yizkor/Slonim1/files/The%2051st%20Brigade%20-%20text.pdf
+0 @S_HOL@ SOUR
+1 TITL מאמר על פרטיזני סלונים
+1 NOTE שלום חולבסקי, קובץ משואה כ״ג · 1995
+1 PUBL https://www.jwmww2.org/%D7%9E%D7%97%D7%AA%D7%A8%D7%AA_%D7%95%D7%A4%D7%A8%D7%98%D7%99%D7%96%D7%A0%D7%99%D7%9D_%D7%9E%D7%92%D7%99%D7%98%D7%95_%D7%A1%D7%9C%D7%95%D7%A0%D7%99%D7%9D
+0 @S_A200@ SOUR
+1 TITL העדות של זהבה רביץ
+1 NOTE ארכיון מורשת · A.200 · 1963
+1 PUBL https://infocenters.co.il/yadyaari/notebook_ext.asp?lang=heb&site=yadyaari&book=146041
+0 @S_LICH@ SOUR
+1 TITL הגיליון האישי של ז׳ניה
+1 NOTE ארכיון מורשת · D.1.6153 · 1944
+1 PUBL https://infocenters.co.il/yadyaari/notebook_ext.asp?lang=heb&site=yadyaari&book=150805
+0 @S_YYPER@ SOUR
+1 TITL דף החבר של פרץ רביץ
+1 NOTE יד יערי · חברי הקיבוצים · 2005
+1 PUBL https://infocenters.co.il/yadyaari/notebook_ext.asp?lang=heb&site=yadyaari&book=140106
+0 @S_NOV@ SOUR
+1 TITL רשימת קדושי נובוגרודק
+1 NOTE JewishGen · ספר נובוגרודק · ספר יזכור
+1 PUBL https://www.jewishgen.org/yizkor/Novogrudok/nov377.html
+0 TRLR
