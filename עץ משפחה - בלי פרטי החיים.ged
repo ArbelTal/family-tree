@@ -81,6 +81,8 @@
 1 SOUR @S_EDUT@
 1 SOUR @S_A200@
 1 SOUR @S_YYPER@
+1 SOUR @S_PER2@
+1 SOUR @S_AL0103@
 1 FAMC @F11@
 1 FAMS @F4@
 0 @ZEH@ INDI
@@ -858,4 +860,19 @@
 1 TITL תעודות הפרטיזנית של זהבה
 1 NOTE ארכיון מורשת · D.1.4914 · 1944
 1 PUBL https://infocenters.co.il/yadyaari/notebook_ext.asp?lang=heb&site=yadyaari&book=149835
+0 @S_PER2@ SOUR
+1 TITL סבא פרץ בצעירותו
+1 NOTE אלבום משפחתי · תמונה 02-04 · ללא תאריך
+0 @S_AL0103@ SOUR
+1 TITL סבא פרץ עם זר פרחים
+1 NOTE אלבום משפחתי · תמונה 01-03 · ללא תאריך
+0 @S_AL0205@ SOUR
+1 TITL שלוש האחיות
+1 NOTE אלבום משפחתי · תמונה 02-05 · ללא תאריך
+0 @S_AL0202@ SOUR
+1 TITL שרונה וחנה
+1 NOTE אלבום משפחתי · תמונה 02-02 · ללא תאריך
+0 @S_AL0104@ SOUR
+1 TITL חנה גבאי
+1 NOTE אלבום משפחתי · תמונה 01-04 · ללא תאריך
 0 TRLR

@@ -86,6 +86,8 @@
 1 SOUR @S_EDUT@
 1 SOUR @S_A200@
 1 SOUR @S_YYPER@
+1 SOUR @S_PER2@
+1 SOUR @S_AL0103@
 1 NOTE רמת ודאות: מאומת. הבן הבכור במשפחת סנדלר מנובוגרודק. שירת בצבא האדום, איבד את הוריו ואת שלושת אחיו, והגיע לאילון ב־1946.
 1 FAMC @F11@
 1 FAMS @F4@
@@ -165,6 +167,8 @@
 2 SURN רביץ
 2 _MARNM טל
 1 SEX F
+1 SOUR @S_AL0205@
+1 SOUR @S_AL0202@
 1 NOTE רמת ודאות: ידע אישי.
 1 FAMC @F4@
 1 FAMS @F5@
@@ -172,7 +176,9 @@
 1 NAME רות /רביץ/
 2 GIVN רות
 2 SURN רביץ
+2 _MARNM בציר
 1 SEX F
+1 SOUR @S_AL0205@
 1 NOTE רמת ודאות: ידע אישי.
 1 FAMC @F4@
 0 @HAN2@ INDI
@@ -181,6 +187,9 @@
 2 SURN רביץ
 2 _MARNM גבאי
 1 SEX F
+1 SOUR @S_AL0205@
+1 SOUR @S_AL0202@
+1 SOUR @S_AL0104@
 1 NOTE רמת ודאות: ידע אישי.
 1 FAMC @F4@
 1 FAMS @F7@
@@ -1045,4 +1054,19 @@
 1 TITL תעודות הפרטיזנית של זהבה
 1 NOTE ארכיון מורשת · D.1.4914 · 1944
 1 PUBL https://infocenters.co.il/yadyaari/notebook_ext.asp?lang=heb&site=yadyaari&book=149835
+0 @S_PER2@ SOUR
+1 TITL סבא פרץ בצעירותו
+1 NOTE אלבום משפחתי · תמונה 02-04 · ללא תאריך
+0 @S_AL0103@ SOUR
+1 TITL סבא פרץ עם זר פרחים
+1 NOTE אלבום משפחתי · תמונה 01-03 · ללא תאריך
+0 @S_AL0205@ SOUR
+1 TITL שלוש האחיות
+1 NOTE אלבום משפחתי · תמונה 02-05 · ללא תאריך
+0 @S_AL0202@ SOUR
+1 TITL שרונה וחנה
+1 NOTE אלבום משפחתי · תמונה 02-02 · ללא תאריך
+0 @S_AL0104@ SOUR
+1 TITL חנה גבאי
+1 NOTE אלבום משפחתי · תמונה 01-04 · ללא תאריך
 0 TRLR
