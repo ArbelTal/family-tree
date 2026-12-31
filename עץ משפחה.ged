@@ -107,6 +107,8 @@
 1 SOUR @S_HOL@
 1 SOUR @S_A200@
 1 SOUR @S_LICH@
+1 SOUR @S_GFH@
+1 SOUR @S_TEUD@
 1 NOTE רמת ודאות: מאומת. פרטיזנית מסלונים, בשם ז׳ניה. לחמה ביערות מ־1942 עד 1944 והשתתפה בפיצוץ רכבות. את פרץ פגשה בלודז׳, ויחד הם הגיעו לארץ באונייה ״ביריה״ ב־1946.
 1 FAMC @F14@
 1 FAMS @F4@
@@ -294,6 +296,7 @@
 1 SOUR @S_EDUT2@
 1 SOUR @S_YYPER@
 1 SOUR @S_NOV@
+1 SOUR @S_YV_BAR@
 1 SOUR https://collections.yadvashem.org/en/names/5256365
 1 NOTE רמת ודאות: מאומת. סנדלר עצמאי מנובוגרודק.
 1 FAMS @F11@
@@ -313,6 +316,8 @@
 1 SOUR @S_EDUT2@
 1 SOUR @S_YYPER@
 1 SOUR @S_NOV@
+1 SOUR @S_YV_HAY@
+1 SOUR @S_YV_HAY2@
 1 SOUR https://collections.yadvashem.org/en/names/882986
 1 NOTE רמת ודאות: מאומת.
 1 FAMS @F11@
@@ -329,6 +334,7 @@
 2 NOTE נרצחה בשואה
 1 SOUR @S_EDUT2@
 1 SOUR @S_NOV@
+1 SOUR @S_YV_HEN@
 1 SOUR https://collections.yadvashem.org/en/names/9230354
 1 NOTE רמת ודאות: מאומת.
 1 FAMC @F11@
@@ -345,6 +351,7 @@
 2 NOTE נרצח בשואה
 1 SOUR @S_EDUT2@
 1 SOUR @S_NOV@
+1 SOUR @S_YV_YIT@
 1 SOUR https://collections.yadvashem.org/en/names/9230357
 1 NOTE רמת ודאות: מאומת.
 1 FAMC @F11@
@@ -361,6 +368,7 @@
 2 NOTE נרצח בשואה
 1 SOUR @S_EDUT2@
 1 SOUR @S_NOV@
+1 SOUR @S_YV_REU@
 1 SOUR https://collections.yadvashem.org/en/names/9230359
 1 NOTE רמת ודאות: מאומת.
 1 FAMC @F11@
@@ -378,6 +386,7 @@
 2 NOTE נרצח בשואה
 1 SOUR @S_EDUT3@
 1 SOUR @S_A200@
+1 SOUR @S_YV_DOV@
 1 SOUR https://collections.yadvashem.org/en/names/9230243
 1 NOTE רמת ודאות: מאומת. יליד סלונים, בנה תנורים וכיריים בעיר ובכפרים. למשפחה היו בית ומטע. היה נשוי פעמיים.
 1 FAMS @F14@
@@ -397,6 +406,7 @@
 2 NOTE נרצחה בשואה
 1 SOUR @S_EDUT3@
 1 SOUR @S_A200@
+1 SOUR @S_YV_RIS@
 1 SOUR https://collections.yadvashem.org/en/names/9230256
 1 NOTE רמת ודאות: מאומת. לבית איינשטיין, מהעיירה דרצ׳ין. עברה לסלונים כשהתחתנה. בדרצ׳ין נשארו הוריה, שתי אחיות ואח, ואח נוסף היגר לארצות הברית.
 1 FAMS @F14@
@@ -412,6 +422,7 @@
 2 NOTE נרצח בשואה
 1 SOUR @S_EDUT3@
 1 SOUR @S_A200@
+1 SOUR @S_YV_MOT@
 1 SOUR https://collections.yadvashem.org/en/names/9230262
 1 NOTE רמת ודאות: מאומת. האח הבכור, מהאישה הראשונה של אביו. חי בארץ ישראל כשלוש שנים וחזר לסלונים לפני המלחמה. היו לו חמישה ילדים.
 1 FAMC @F15@
@@ -428,6 +439,7 @@
 2 NOTE נרצחה בשואה
 1 SOUR @S_EDUT3@
 1 SOUR @S_A200@
+1 SOUR @S_YV_LEA@
 1 SOUR https://collections.yadvashem.org/en/names/9230279
 1 NOTE רמת ודאות: מאומת. האחות הבוגרת, מהאישה הראשונה של אביה. נלקחה באקציה של נובמבר 1941 עם בתה הקטנה. בת אחרת שלה, שרה, ניצלה.
 1 FAMC @F15@
@@ -444,6 +456,7 @@
 2 NOTE נרצח בשואה
 1 SOUR @S_EDUT3@
 1 SOUR @S_A200@
+1 SOUR @S_YV_YOS@
 1 SOUR https://collections.yadvashem.org/en/names/9230283
 1 NOTE רמת ודאות: מאומת.
 1 FAMC @F14@
@@ -460,6 +473,7 @@
 2 NOTE נפל כחייל בצבא פולין
 1 SOUR @S_EDUT3@
 1 SOUR @S_A200@
+1 SOUR @S_YV_AHA@
 1 SOUR https://collections.yadvashem.org/en/names/9230288
 1 NOTE רמת ודאות: מאומת. גויס לצבא פולין ונפל ב־1939. אחיו הבכור היה בקבורתו.
 1 FAMC @F14@
@@ -477,6 +491,7 @@
 1 SOUR @S_PART@
 1 SOUR @S_HOL@
 1 SOUR @S_A200@
+1 SOUR @S_YV_AVY@
 1 SOUR https://collections.yadvashem.org/en/names/9230298
 1 NOTE רמת ודאות: מאומת. אחיה התאום של זהבה. יצא ליער מוקדם, והוציא אליו את זהבה מהגטו. נפל ליד ורשה ב־1944 כחייל בצבא הסובייטי.
 1 FAMC @F14@
@@ -493,6 +508,7 @@
 2 NOTE נרצחה בשואה
 1 SOUR @S_EDUT3@
 1 SOUR @S_A200@
+1 SOUR @S_YV_ROZ@
 1 SOUR https://collections.yadvashem.org/en/names/9230339
 1 NOTE רמת ודאות: מאומת. האחות הקטנה. הסתתרה עם זהבה בבור ובדרך לדרצ׳ין וחזרה.
 1 FAMC @F14@
@@ -965,4 +981,68 @@
 1 TITL רשימת קדושי נובוגרודק
 1 NOTE JewishGen · ספר נובוגרודק · ספר יזכור
 1 PUBL https://www.jewishgen.org/yizkor/Novogrudok/nov377.html
+0 @S_YV_BAR@ SOUR
+1 TITL יד ושם: ברוך רביץ
+1 NOTE יד ושם · רשומה 9230342 · ללא תאריך
+1 PUBL https://collections.yadvashem.org/en/names/9230342
+0 @S_YV_HAY@ SOUR
+1 TITL יד ושם: חיה רביץ
+1 NOTE יד ושם · רשומה 9230350 · ללא תאריך
+1 PUBL https://collections.yadvashem.org/en/names/9230350
+0 @S_YV_HAY2@ SOUR
+1 TITL דף העד לחיה
+1 NOTE יד ושם · דף עד 882986 · דף עד
+1 PUBL https://collections.yadvashem.org/en/names/882986
+0 @S_YV_HEN@ SOUR
+1 TITL יד ושם: הניה רביץ
+1 NOTE יד ושם · רשומה 9230354 · ללא תאריך
+1 PUBL https://collections.yadvashem.org/en/names/9230354
+0 @S_YV_YIT@ SOUR
+1 TITL יד ושם: יצחק רביץ
+1 NOTE יד ושם · רשומה 9230357 · ללא תאריך
+1 PUBL https://collections.yadvashem.org/en/names/9230357
+0 @S_YV_REU@ SOUR
+1 TITL יד ושם: ראובן רביץ
+1 NOTE יד ושם · רשומה 9230359 · ללא תאריך
+1 PUBL https://collections.yadvashem.org/en/names/9230359
+0 @S_YV_DOV@ SOUR
+1 TITL יד ושם: דב יקימובסקי
+1 NOTE יד ושם · רשומה 9230243 · ללא תאריך
+1 PUBL https://collections.yadvashem.org/en/names/9230243
+0 @S_YV_RIS@ SOUR
+1 TITL יד ושם: ריישה יקימובסקי
+1 NOTE יד ושם · רשומה 9230256 · ללא תאריך
+1 PUBL https://collections.yadvashem.org/en/names/9230256
+0 @S_YV_MOT@ SOUR
+1 TITL יד ושם: מוטל יקימובסקי
+1 NOTE יד ושם · רשומה 9230262 · ללא תאריך
+1 PUBL https://collections.yadvashem.org/en/names/9230262
+0 @S_YV_LEA@ SOUR
+1 TITL יד ושם: לאה יקימובסקי
+1 NOTE יד ושם · רשומה 9230279 · ללא תאריך
+1 PUBL https://collections.yadvashem.org/en/names/9230279
+0 @S_YV_YOS@ SOUR
+1 TITL יד ושם: יוסל יקימובסקי
+1 NOTE יד ושם · רשומה 9230283 · ללא תאריך
+1 PUBL https://collections.yadvashem.org/en/names/9230283
+0 @S_YV_AHA@ SOUR
+1 TITL יד ושם: אהרון יקימובסקי
+1 NOTE יד ושם · רשומה 9230288 · ללא תאריך
+1 PUBL https://collections.yadvashem.org/en/names/9230288
+0 @S_YV_AVY@ SOUR
+1 TITL יד ושם: אברהם יקימובסקי
+1 NOTE יד ושם · רשומה 9230298 · ללא תאריך
+1 PUBL https://collections.yadvashem.org/en/names/9230298
+0 @S_YV_ROZ@ SOUR
+1 TITL יד ושם: רוזה יקימובסקי
+1 NOTE יד ושם · רשומה 9230339 · ללא תאריך
+1 PUBL https://collections.yadvashem.org/en/names/9230339
+0 @S_GFH@ SOUR
+1 TITL זהבה, פרטיזנית
+1 NOTE ארכיון בית לוחמי הגטאות · תצלום 39772 · תקופת מלחמת העולם השנייה
+1 PUBL https://www.infocenters.co.il/gfh/notebook_ext.asp?book=35628&lang=heb&site=gfh
+0 @S_TEUD@ SOUR
+1 TITL תעודות הפרטיזנית של זהבה
+1 NOTE ארכיון מורשת · D.1.4914 · 1944
+1 PUBL https://infocenters.co.il/yadyaari/notebook_ext.asp?lang=heb&site=yadyaari&book=149835
 0 TRLR
